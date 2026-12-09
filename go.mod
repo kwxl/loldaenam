@@ -1,4 +1,4 @@
-module loldaenam
+module github.com/kwxl/loldaenam
 
 go 1.27.4
 
