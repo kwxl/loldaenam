@@ -10,8 +10,8 @@ import (
 
 	"github.com/bwmarrin/discordgo"
 
-	"loldaenam/internal/store"
-	"loldaenam/internal/web"
+	"github.com/kwxl/loldaenam/internal/store"
+	"github.com/kwxl/loldaenam/internal/web"
 )
 
 func (b *Bot) handleReserveSubcommand(s *discordgo.Session, i *discordgo.InteractionCreate) error {

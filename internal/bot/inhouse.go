@@ -14,8 +14,8 @@ import (
 
 	"github.com/bwmarrin/discordgo"
 
-	"loldaenam/internal/store"
-	"loldaenam/internal/web"
+	"github.com/kwxl/loldaenam/internal/store"
+	"github.com/kwxl/loldaenam/internal/web"
 )
 
 const gamePlayerCount = 10

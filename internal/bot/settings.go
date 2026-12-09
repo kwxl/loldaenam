@@ -5,7 +5,7 @@ import (
 
 	"github.com/bwmarrin/discordgo"
 
-	"loldaenam/internal/store"
+	"github.com/kwxl/loldaenam/internal/store"
 )
 
 func (b *Bot) settingsCommand() Command {

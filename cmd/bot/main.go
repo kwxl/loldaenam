@@ -8,10 +8,10 @@ import (
 	"sync"
 	"syscall"
 
-	"loldaenam/internal/bot"
-	"loldaenam/internal/config"
-	"loldaenam/internal/store"
-	"loldaenam/internal/web"
+	"github.com/kwxl/loldaenam/internal/bot"
+	"github.com/kwxl/loldaenam/internal/config"
+	"github.com/kwxl/loldaenam/internal/store"
+	"github.com/kwxl/loldaenam/internal/web"
 )
 
 func main() {
