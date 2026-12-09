@@ -123,7 +123,7 @@ func (b *Bot) inhouseCommand() Command {
 						{
 							Type:        discordgo.ApplicationCommandOptionUser,
 							Name:        "주최자",
-							Description: "삭제할 내전의 주최자 (관리자 전용, 생략 시 본인 내전)",
+							Description: "삭제할 내전의 주최자 (관리자 전용)",
 							Required:    false,
 						},
 					},
@@ -744,7 +744,7 @@ func (b *Bot) handleTeamModeComponent(s *discordgo.Session, i *discordgo.Interac
 	_, err = sendMessage(
 		s,
 		noticeChannel,
-		fmt.Sprintf("**[%s] 직접 팀 구성이 진행 중입니다!**\n누구나 아래 링크에서 주최자가 팀을 짜는 과정을 실시간으로 볼 수 있습니다 (수정 권한은 주최자 전용):\n%s", title, publicURL),
+		fmt.Sprintf("**[%s] 직접 팀 구성이 진행 중입니다!**\n누구나 아래 링크에서 주최자가 팀을 짜는 과정을 실시간으로 볼 수 있습니다\n%s", title, publicURL),
 		publicBtn...,
 	)
 	if err != nil {
